@@ -1,9 +1,8 @@
-# The Funniest One-Line Excuse for Being Late
+# funniest-late-excuse-lynx81-20261211
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![free entry](https://img.shields.io/badge/entry-free-green)
-![Node stdlib](https://img.shields.io/badge/Node-stdlib%20only-brightgreen)
-![120 chars max](https://img.shields.io/badge/length-%E2%89%A4120%20chars-orange)
+[![make.fun · u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/daystoreotc2/funniest-late-excuse-lynx81-20261211/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/daystoreotc2/funniest-late-excuse-lynx81-20261211/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
 
 > Sorry I'm late—a toddler hid one of my shoes in her stroller, and its release cost two crackers and most of my dignity.
 
